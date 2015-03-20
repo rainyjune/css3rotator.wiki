@@ -1,4 +1,4 @@
-* 判断用户的滑动方向，是向左还是向右？
+* 判断用户的滑动方向，是向左还是向右？基于 zepto.touch.js ，同时需要实现 swipeHorizontalCancel 自定义事件，当水平方向滑动距离非常小时触发。需要增加自定义的 touchmoveMy 事件，支持返回需要页面 translateX 的距离。
 * 如何让slider 随着手指滑动而移动？
 * 如何让图片铺满 slider page？使用 background-image 方案。
 * 记录当前 page 的 index。
