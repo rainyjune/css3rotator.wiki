@@ -44,3 +44,17 @@ CSS3 3D Transforms Support:
 * Android 3+
 
 结论：主流平台均已支持。注意在 Android 平台上3-不支持。
+
+若基于 flexbox 实现 slider 排版，需要注意 flexbox 在各个浏览器的支持情况：
+* iOS 3.2+
+* Android 2.1+
+* IE 10+
+* Firefox 2+
+* Chrome 4+
+* Safari 3.1+
+* Opera 12.1+ 
+
+结论：目前在移动端浏览器中均已支持 flexbox 渲染。
+
+Why flexbox ?
+基于 px 和 float 的方式也可以实现排版效果，但无法实现自适应布局。例如当在移动设备浏览器上横竖屏切换时无法实现自适应宽度。
