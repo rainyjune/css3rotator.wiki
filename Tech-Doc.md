@@ -4,3 +4,9 @@
 4.记录当前 page 的 index。
 
 slider page 基于 flexbox 排版布局，每个 page 中的图片以background-image 形式渲染。
+
+如何处理横竖屏切换？
+
+如何处理 slideWidth？
+
+如何处理自动滑动？
