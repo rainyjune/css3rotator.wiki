@@ -6,6 +6,7 @@
 slider page 基于 flexbox 排版布局，每个 page 中的图片以background-image 形式渲染。
 
 如何处理横竖屏切换？
+目前的办法是监听 orientationchange 事件，触发后先禁用 transition 。然后500毫秒后设置当前 page 铺满屏幕，再重新启用 transition 。
 
 如何处理 slideWidth？
 
