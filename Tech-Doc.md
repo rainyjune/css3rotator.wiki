@@ -1,7 +1,7 @@
 * 判断用户的滑动方向，是向左还是向右？基于 zepto.touch.js ，同时需要实现 swipeHorizontalCancel 自定义事件，当水平方向滑动距离非常小时触发。需要增加自定义的 touchmoveMy 事件，支持返回需要页面 translateX 的距离。
-* 如何让slider 随着手指滑动而移动？
+* 如何让slider 随着手指滑动而移动？ 滑动开始时禁用 transiton-duration ,手指移动时动态更改 translatex 值。
 * 如何让图片铺满 slider page？使用 background-image 方案。
-* 记录当前 page 的 index。
+* 记录当前 page 的 index。目前分为两个值， 变量 pageIndex 标识原始索引，变量 slidePageIndex 用以标识当前显示的是第几个页面，这个数值和 pageIndex 不同。
 
 slider page 基于 flexbox 排版布局，每个 page 中的图片以background-image 形式渲染。
 
