@@ -10,9 +10,9 @@ slider page 基于 flexbox 排版布局，每个 page 中的图片以background-
 
 * 如何处理 slideWidth？ 这是一个配置参数，用户可以传递此值作为每次滑动的步长，默认值是容器的宽度。
 
-如何处理自动滑动？增加配置参数，若开启则自动开始播放。
+* 如何处理自动滑动？增加配置参数，若开启则自动开始播放。
 
-页面滑动采用哪种方式？transition 还是 animation ？ 目前采用的是 transition+transform 方案。
+* 页面滑动采用哪种方式？transition 还是 animation ？ 目前采用的是 transition+transform 方案。
 
 CSS3 Animation Support:
 * IE 10+
