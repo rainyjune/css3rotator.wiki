@@ -39,3 +39,12 @@ dispose	| Releases resources held by this Css3Rotator. Call this method when the
 next Method | Navigates to the next page.
 previous Method	| Navigates to the previous item.
 removeEventListener Method | Removes an event handler for the specified event that the addEventListener method registered.
+
+### Properties
+The Css3Rotator object has these properties.
+
+Property | Access type | Description
+------------- | ------------- | -------------
+currentPage Property | Read/write | Gets or sets the index of the currently displayed page.
+element | Read-only | Gets the HTML element that hosts this Css3Rotator.
+itemDataSource | Read/write | Gets or sets the data source that provides the Css3Rotator with items to display. The Css3Rotator displays one item at a time, on its own page.
