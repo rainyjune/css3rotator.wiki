@@ -30,6 +30,7 @@ pageselected Event | Raised when the Css3Rotator flips to a page.
 ### Methods
 The Css3Rotator object has these methods.
 Method	| Description
+------------- | -------------
 addEventListener Method	| Registers an event handler for the specified event.
 count Method	| Returns the number of items in the Css3Rotator control's itemDataSource.
 dispatchEvent	|Raises an event of the specified type and with additional properties.
