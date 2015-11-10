@@ -47,4 +47,3 @@ Property | Access type | Description
 ------------- | ------------- | -------------
 currentPage Property | Read/write | Gets or sets the index of the currently displayed page.
 element | Read-only | Gets the HTML element that hosts this Css3Rotator.
-itemDataSource | Read/write | Gets or sets the data source that provides the Css3Rotator with items to display. The Css3Rotator displays one item at a time, on its own page.
