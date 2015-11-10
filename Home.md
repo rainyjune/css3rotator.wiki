@@ -26,3 +26,14 @@ Event |	Description
 pagecompleted Event | Raised when the Css3Rotator flips to a page and its renderer function completes.
 pageselected Event | Raised when the Css3Rotator flips to a page.
 
+
+### Methods
+The Css3Rotator object has these methods.
+Method	| Description
+addEventListener Method	| Registers an event handler for the specified event.
+count Method	| Returns the number of items in the Css3Rotator control's itemDataSource.
+dispatchEvent	|Raises an event of the specified type and with additional properties.
+dispose	| Releases resources held by this Css3Rotator. Call this method when the Css3Rotator is no longer needed. After calling this method, the Css3Rotator becomes unusable.
+next Method	| Navigates to the next page.
+previous Method	| Navigates to the previous item.
+removeEventListener Method | Removes an event handler for the specified event that the addEventListener method registered.
